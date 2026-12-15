@@ -42,17 +42,17 @@ export const categoriaLabel = (c: ItemOrden['categoria']) => CATEGORIAS.find(([k
 
 // Estados de cotización: valor en BD, etiqueta y color.
 export const ESTADOS_COT: readonly (readonly [EstadoCotizacion, string, string])[] = [
-  ['en_espera', 'En espera', 'bg-amber-100 text-amber-800 ring-amber-300'],
-  ['aceptada', 'Aceptada', 'bg-emerald-100 text-emerald-800 ring-emerald-300'],
-  ['rechazada', 'Rechazada', 'bg-red-100 text-red-800 ring-red-300'],
+  ['en_espera', 'En espera', 'bg-amber-500/15 text-amber-300 ring-amber-500/40'],
+  ['aceptada', 'Aceptada', 'bg-emerald-500/15 text-emerald-300 ring-emerald-500/40'],
+  ['rechazada', 'Rechazada', 'bg-red-500/15 text-red-300 ring-red-500/40'],
 ];
 export const estadoCot = (e?: EstadoCotizacion | null) => ESTADOS_COT.find(([k]) => k === e) || ESTADOS_COT[0];
 
 // Estados de OT: únicamente En proceso (azul), En espera (amarillo) y Terminado (verde).
 export const ESTADOS_OT_UI: readonly (readonly [EstadoOT, string, string])[] = [
-  ['En Diagnóstico', 'En proceso', 'bg-blue-100 text-blue-800 ring-blue-300'],
-  ['Esperando Repuestos', 'En espera', 'bg-amber-100 text-amber-800 ring-amber-300'],
-  ['Listo para Entrega', 'Terminado', 'bg-emerald-100 text-emerald-800 ring-emerald-300'],
+  ['En Diagnóstico', 'En proceso', 'bg-sky-500/15 text-sky-300 ring-sky-500/40'],
+  ['Esperando Repuestos', 'En espera', 'bg-amber-500/15 text-amber-300 ring-amber-500/40'],
+  ['Listo para Entrega', 'Terminado', 'bg-emerald-500/15 text-emerald-300 ring-emerald-500/40'],
 ];
 
 /** Normaliza cualquier valor del enum `estado_ot` (incluidos los antiguos) a uno de los 3 estados vigentes. */

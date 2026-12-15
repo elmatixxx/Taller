@@ -58,5 +58,5 @@ export function DescargarPDF({orden}:{orden:Orden}) {
   pdf.setDrawColor(60); pdf.line(25,270,85,270); pdf.line(125,270,185,270); pdf.setFontSize(8); pdf.text('Firma cliente',44,275); pdf.text(TALLER.nombre+' · '+TALLER.cargo,128,275);
   pdf.save((esCot?'Cotizacion-':'OT-')+orden.numero+'.pdf');
  }
- return <button onClick={descargar} className="bg-slate-800 text-white">Descargar PDF</button>;
+ return <button onClick={descargar} className="btn-secondary"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>PDF</button>;
 }
